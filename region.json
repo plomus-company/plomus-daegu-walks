@@ -1,0 +1,16 @@
+{
+  "slug":"daegu",
+  "name":"대구",
+  "en":"DAEGU",
+  "tag":"산사의 아침부터 시장의 불빛까지",
+  "places":[
+    {"name":"동화사","en":"Donghwasa Temple","theme":"mountain","model":"temple","time":"morning","item":"오동꽃","fact":"팔공산 자락 동화사에는 한겨울에 오동나무 꽃이 피어 절 이름을 바꿨다는 이야기가 전해져요.","question":"동화사 이름에 얽힌 전설에서 한겨울에 꽃을 피운 나무는 무엇일까요?","answers":["벚나무","오동나무","매화나무"],"correct":1},
+    {"name":"수성못","en":"Suseong Lake","theme":"garden","model":"lake","time":"dusk","item":"노을 엽서","fact":"노을이 비치는 수성못 둘레를 걸어 보세요. 이 못은 원래 논밭에 물을 대려고 만들었어요.","question":"수성못을 처음 만든 목적은 무엇이었을까요?","answers":["농업용수 공급","수상 경기 개최","물고기 양식"],"correct":0},
+    {"name":"서문시장","en":"Seomun Market","theme":"city","model":"market","time":"night","item":"조각보","fact":"알록달록한 옷감이 쌓인 가게를 찾아보세요. 서문시장은 조선 후기부터 포목으로 이름을 날렸어요.","question":"조선 후기 서문시장을 전국에 알린 상품은 무엇일까요?","answers":["도자기","놋그릇","포목"],"correct":2}
+  ],
+  "sources":[
+    "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=9a4021bf-d308-4920-b584-35860b4fcf8f",
+    "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=dd41aed4-2334-4347-8b6b-812d3167eae2",
+    "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=5914c765-2d7f-447b-a8e1-6bdd32b9d9e1"
+  ]
+}
